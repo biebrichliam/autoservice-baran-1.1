@@ -1,0 +1,12 @@
+# Cloudflare Pages: Projekt-Konfiguration (Bindings für die Pages Functions)
+name = "autoservice-baran-entwurf"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+# Datenbank für Kontaktanfragen. Einsehen: Cloudflare-Dashboard → Storage & Databases → D1
+# → autoservice-baran-anfragen → Console:  SELECT * FROM anfragen ORDER BY id DESC;
+[[d1_databases]]
+binding = "DB"
+database_name = "autoservice-baran-anfragen"
+database_id = "2e7c5f52-a3e0-49e9-8e71-13d3e15629c4"
+migrations_dir = "migrations"

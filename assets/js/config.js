@@ -41,6 +41,7 @@ window.SITE = {
   ],
 
   /* Social Media – "#" durch echte URLs ersetzen. Leere Einträge ("") werden ausgeblendet. */
+  // Profil-URLs eintragen; "#" oder leer = Symbol wird nicht angezeigt
   social: {
     instagram: "#",
     facebook: "#",

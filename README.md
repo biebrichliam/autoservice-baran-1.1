@@ -9,9 +9,10 @@ Statische One-Page-Website (HTML/CSS/JS, GSAP + ScrollTrigger + Flip + Lenis, lo
 - **impressum.html / datenschutz.html** – Platzhaltertexte, rechtlich prüfen lassen.
 
 ## Bilder
-Liegen in `assets/img/` (WebP, mehrere Größen). Die gelieferten Originale (`assets/img/originals/`) sind nur ca. 170–300 px breit
-und wirken daher unscharf. Hochauflösende Fotos einfach unter denselben Dateinamen ersetzen
-(`showroom-640/1280/1920.webp`, `werkstatt-640/1200.webp`). Fahrzeugfotos: Feld `image` in `config.js`.
+Showroom- und Werkstattfotos sind vorerst Platzhalter (`assets/img/platzhalter.svg` mit „Foto folgt“, für Hero und Fahrzeug-Hintergrund `platzhalter-hintergrund.svg`) – das Material
+kommt noch. Neue Fotos als WebP nach `assets/img/` legen und in `index.html` die vier Stellen mit
+`platzhalter`-Bilder austauschen (Hero, Über uns, Fahrzeugbestand-Hintergrund, Werkstatt).
+Fahrzeugfotos: Feld `image` in `config.js`.
 
 ## Kontaktformular
 Läuft über Cloudflare Pages: `functions/api/kontakt.js` prüft die Eingaben und speichert sie in der D1-Datenbank **autoservice-baran-anfragen** (Konfiguration in `wrangler.toml`).

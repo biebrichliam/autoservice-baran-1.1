@@ -17,7 +17,6 @@
   <meta property="og:site_name" content="Autoservice Baran">
   <meta property="og:title" content="Autoservice Baran – Ihr nächstes Fahrzeug wartet auf euch.">
   <meta property="og:description" content="Fahrzeugverkauf · Weltweiter Import · Kfz-Service in Weidenstetten bei Ulm.">
-  <meta property="og:image" content="https://www.autoservice-baran.de/assets/img/og-image.jpg"><!-- [Domain anpassen] -->
   <meta property="og:url" content="https://www.autoservice-baran.de/">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -26,8 +25,6 @@
   <!-- Schriften lokal (DSGVO: keine Verbindung zu Google Fonts) -->
   <link rel="preload" href="assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <!-- LCP-Bild früh laden -->
-  <link rel="preload" as="image" href="assets/img/showroom-1280.webp" imagesrcset="assets/img/showroom-640.webp 640w, assets/img/showroom-1280.webp 1280w, assets/img/showroom-1920.webp 1920w" imagesizes="100vw">
 
   <link rel="stylesheet" href="assets/css/style.css">
 
@@ -41,7 +38,6 @@
     "slogan": "Ihr nächstes Fahrzeug wartet auf euch.",
     "description": "Fahrzeugverkauf, weltweiter Fahrzeug-Import und Kfz-Service in Weidenstetten bei Ulm.",
     "url": "https://www.autoservice-baran.de/",
-    "image": "https://www.autoservice-baran.de/assets/img/og-image.jpg",
     "telephone": "+49 170 3503544",
     "priceRange": "€€",
     "address": {
@@ -178,7 +174,7 @@
         <a href="#werkstatt">Werkstatt</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
-      <a class="nav__phone" data-bind-href="tel" href="tel:+491703503544">
+      <a class="nav__phone" data-bind-href="tel" href="tel:+491703503544" aria-label="Anrufen: 0170 350 3544">
         <svg class="icon"><use href="#i-phone"/></svg><span data-bind="contact.phone">0170 350 3544</span>
       </a>
       <a href="#kontakt" class="btn btn--red btn--sm magnetic nav__cta" data-cursor="hover">Termin</a>
@@ -205,10 +201,8 @@
     <section class="hero" id="start" aria-label="Willkommen">
       <div class="hero__media">
         <picture>
-          <img class="hero__img" src="assets/img/showroom-1280.webp"
-               srcset="assets/img/showroom-640.webp 640w, assets/img/showroom-1280.webp 1280w, assets/img/showroom-1920.webp 1920w"
-               sizes="100vw" width="1280" height="605" fetchpriority="high" decoding="async"
-               alt="Heller Showroom von Autoservice Baran mit Premium-Fahrzeugen von Mercedes-Benz, Audi und Range Rover">
+          <img class="hero__img" src="assets/img/platzhalter-hintergrund.svg" width="1600" height="1000" fetchpriority="high" decoding="async"
+               alt="">
         </picture>
         <!-- Scheinwerfer-Lichtkegel -->
         <div class="hero__beam hero__beam--l" aria-hidden="true"></div>
@@ -263,11 +257,10 @@
         </div>
         <figure class="about__media" data-reveal="clip">
           <div class="img-zoom">
-            <img src="assets/img/werkstatt-640.webp" srcset="assets/img/werkstatt-640.webp 640w, assets/img/werkstatt-1200.webp 1200w" sizes="(min-width: 900px) 45vw, 100vw"
-                 width="640" height="644" loading="lazy" decoding="async" data-parallax
-                 alt="Moderne Werkstatt von Autoservice Baran mit rot-schwarzen Werkzeugschränken, Hebebühne und Epoxidboden">
+            <img src="assets/img/platzhalter.svg"
+                 width="1600" height="1000" loading="lazy" decoding="async" data-parallax
+                 alt="Platzhalter – Foto folgt">
           </div>
-          <figcaption>Unsere Werkstatt in Weidenstetten</figcaption>
         </figure>
       </div>
 
@@ -394,7 +387,7 @@
     <!-- ============================ FAHRZEUGBESTAND ============================ -->
     <section class="section stock" id="fahrzeuge">
       <div class="stock__bg" aria-hidden="true">
-        <img src="assets/img/showroom-1280.webp" srcset="assets/img/showroom-640.webp 640w, assets/img/showroom-1280.webp 1280w" sizes="100vw" alt="" loading="lazy" decoding="async" data-parallax>
+        <img src="assets/img/platzhalter-hintergrund.svg" alt="" loading="lazy" decoding="async" data-parallax>
       </div>
       <div class="container">
         <header class="section-head section-head--row">
@@ -464,9 +457,9 @@
     <!-- ============================== WERKSTATT ============================== -->
     <section class="section workshop" id="werkstatt">
       <div class="workshop__reveal" data-workshop-reveal>
-        <img src="assets/img/werkstatt-1200.webp" srcset="assets/img/werkstatt-640.webp 640w, assets/img/werkstatt-1200.webp 1200w" sizes="100vw"
-             width="1200" height="1207" loading="lazy" decoding="async"
-             alt="Blick in die Werkstatt: Hebebühne, rote Werkzeugschränke und glänzender Epoxidboden">
+        <img src="assets/img/platzhalter.svg"
+             width="1600" height="1000" loading="lazy" decoding="async"
+             alt="Platzhalter – Foto folgt">
         <div class="workshop__reveal-text">
           <p class="eyebrow"><span class="eyebrow__line"></span>Kfz-Service</p>
           <h2 class="h1 chrome-text">Werkstatt</h2>

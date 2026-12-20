@@ -74,8 +74,8 @@
     if (socials && SITE.social) {
       const labels = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok", google: "Google-Profil" };
       socials.innerHTML = Object.entries(SITE.social)
-        .filter(([, url]) => url)
-        .map(([k, url]) => `<a href="${esc(url)}" ${url !== "#" ? 'target="_blank" rel="noopener"' : ""} aria-label="${labels[k] || k}" data-cursor="hover"><svg class="icon"><use href="#i-${k}"/></svg></a>`)
+        .filter(([, url]) => url && url !== "#") // nur echte Profile zeigen, keine toten Links
+        .map(([k, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener" aria-label="${labels[k] || k}" data-cursor="hover"><svg class="icon"><use href="#i-${k}"/></svg></a>`)
         .join("");
     }
 
@@ -275,7 +275,8 @@
       .from(".hero__sub", { y: 20, opacity: 0, duration: 1 }, 0.9)
       .from(".hero__ctas .btn", { y: 30, opacity: 0, duration: 1, stagger: 0.12 }, 1.0)
       .from(".scroll-ind", { opacity: 0, y: 20, duration: 1 }, 1.3)
-      .from(".nav", { yPercent: -100, opacity: 0, duration: 1.2 }, 0.4)
+      // fromTo mit festem Ziel + clearProps: sonst kann die Leiste oberhalb des Bildschirms hängen bleiben
+      .fromTo(".nav", { yPercent: -100, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 1.2, clearProps: "transform,translate,opacity" }, 0.4)
       .add(split.revert); // danach wieder durchgehender Chrom-Verlauf
   }
 
